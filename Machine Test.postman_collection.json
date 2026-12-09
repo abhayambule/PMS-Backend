@@ -1,0 +1,332 @@
+{
+  "info": {
+    "_postman_id": "7955e02b-6cf9-43ca-bb88-aa8af9683f79",
+    "name": "Machine Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "34216948"
+  },
+  "item": [
+    {
+      "name": "Get Appraisal cycle id",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/appraisal-cycles",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "appraisal-cycles"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\":\"neha.manager@gmail.com\",\r\n    \"password\":\"Demo@123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Goals",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/goals/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "goals",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Goals",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"cycleId\": \"b1b4caee-a38d-4b8d-ba87-8ec34421ae1e\",\r\n    \"title\": \"Complete Demo Project\",\r\n    \"description\": \"10 lorem\",\r\n    \"weightage\": \"20\",\r\n    \"targetMetric\": \"edfs\",\r\n    \"dueDate\": \"2027-01-03\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/goals/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "goals",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Approve / Reject Goals",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"goalId\":\"04bbebd4-8789-4bde-81a8-ed68f28af613\",\r\n    \"status\" :\"APPROVED\",\r\n    \"managerNotes\":\"Goal APPROVED\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/goals/review",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "goals",
+            "review"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Self Evolutin",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"appraisalId\":\"24a9af13-9a03-4b9a-b1b4-c6ab790c81a4\",\r\n    \"overallRating\": \"4\",\r\n    \"summary\": \"Test\",\r\n    \"goalRatings\": [{\r\n      \"goalId\": \"04bbebd4-8789-4bde-81a8-ed68f28af613\",\r\n      \"rating\": 3,\r\n      \"comments\": \"Good progress\"\r\n    }]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/evaluates/self-evaluation",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "evaluates",
+            "self-evaluation"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Manager Evolution",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"appraisalId\": \"24a9af13-9a03-4b9a-b1b4-c6ab790c81a4\",\r\n    \"overallRating\": 4,\r\n    \"potentialRating\": \"HIGH\",\r\n    \"summary\": \"Consistently met goals and demonstrated strong potential.\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/evaluates/manager-evaluation",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "evaluates",
+            "manager-evaluation"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Pending Promotion",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/increment/pending",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "increment",
+            "pending"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Finalize Promotion",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"appraisalId\": \"24a9af13-9a03-4b9a-b1b4-c6ab790c81a4\",\r\n    \"decision\": \"APPROVED\",\r\n    \"remarks\": \"1final approved\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/increment/finalize",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "increment",
+            "finalize"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
