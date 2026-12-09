@@ -14,7 +14,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdhYzI5YS0xYTdkLTQxMGMtYTZhYi1hYzIxZmU3ZTc0OWUiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3ODQwNzksImV4cCI6MTc5Njg3MDQ3OX0._bF7-0jYBQLKD3AQ1zImw0ZFUSmqjZsxl5fFOs3DmtU",
               "type": "string"
             }
           ]
@@ -34,7 +34,124 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "UnAuthenticate",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/appraisal-cycles",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "appraisal-cycles"
+              ]
+            }
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "52"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"34-4svpeEk4zRYa/HrLGVXMm6YmqHo\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:42:16 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": false,\n    \"message\": \"User no longer exists.\"\n}"
+        },
+        {
+          "name": "Success",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/appraisal-cycles",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "appraisal-cycles"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "234"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"ea-RIEppWdI70WFTdm93taH72F5OCs\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:42:46 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": [\n        {\n            \"id\": \"856875cc-f3c4-4ff2-8bf6-84b33e8a8622\",\n            \"name\": \"FY 2026-27 Annual Appraisal\",\n            \"year\": 2026,\n            \"period\": \"ANNUAL\",\n            \"status\": \"ACTIVE\",\n            \"end_date\": \"2027-03-08T18:30:00.000Z\",\n            \"created_at\": \"2026-12-09T02:39:22.449Z\"\n        }\n    ]\n}"
+        }
+      ]
     },
     {
       "name": "Login",
@@ -43,7 +160,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"email\":\"neha.manager@gmail.com\",\r\n    \"password\":\"Demo@123\"\r\n}",
+          "raw": "{\r\n    \"email\":\"aarav.employee@gmai.com\",\r\n    \"password\":\"Demo@123\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -64,7 +181,280 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "HR Login",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\":\"riya.hr@gmail.com\",\r\n    \"password\":\"Demo@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "408"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"198-GPs6kruyvNzVxTTVrZ/yzzdaxjI\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:39:53 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": {\n        \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzNGM0YTM1Ni03ZWUyLTQzOWUtOGJmMC0zMTBjZjdmYWM2NTYiLCJyb2xlIjoiSFJfTUFOQUdFUiIsImlhdCI6MTc5Njc4Mzk5MywiZXhwIjoxNzk2ODcwMzkzfQ.vLmxU1KNVeifmb8y3XPw0dcP4j4bvAYPkBABE4BqRHc\",\n        \"user\": {\n            \"id\": \"34c4a356-7ee2-439e-8bf0-310cf7fac656\",\n            \"employeeId\": \"34c4a356-7ee2-439e-8bf0-310cf7fac656\",\n            \"email\": \"riya.hr@gmail.com\",\n            \"role\": \"HR_MANAGER\"\n        }\n    }\n}"
+        },
+        {
+          "name": "MAnager Login",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\":\"neha.manager@gmail.com\",\r\n    \"password\":\"Demo@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "417"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1a1-4HxRiRdJNGz0MII1eFJT9JVNJHA\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:40:48 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": {\n        \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMzkwNWEwNi0wNTdlLTQwMWYtOGQ4NS00MjQ3NWMxMWM3NzAiLCJyb2xlIjoiREVQVF9NQU5BR0VSIiwiaWF0IjoxNzk2Nzg0MDQ4LCJleHAiOjE3OTY4NzA0NDh9.sbq-xx35M4STOWNHiK6RFoXagfGVl2J84FRkgUfQrSk\",\n        \"user\": {\n            \"id\": \"23905a06-057e-401f-8d85-42475c11c770\",\n            \"employeeId\": \"23905a06-057e-401f-8d85-42475c11c770\",\n            \"email\": \"neha.manager@gmail.com\",\n            \"role\": \"DEPT_MANAGER\"\n        }\n    }\n}"
+        },
+        {
+          "name": "Employee Login",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\":\"aarav.employee@gmail.com\",\r\n    \"password\":\"Demo@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "410"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"19a-JTaUba+xhqtJO6dacwfteOvNhkU\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:41:19 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": {\n        \"token\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdhYzI5YS0xYTdkLTQxMGMtYTZhYi1hYzIxZmU3ZTc0OWUiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3ODQwNzksImV4cCI6MTc5Njg3MDQ3OX0._bF7-0jYBQLKD3AQ1zImw0ZFUSmqjZsxl5fFOs3DmtU\",\n        \"user\": {\n            \"id\": \"207ac29a-1a7d-410c-a6ab-ac21fe7e749e\",\n            \"employeeId\": \"207ac29a-1a7d-410c-a6ab-ac21fe7e749e\",\n            \"email\": \"aarav.employee@gmail.com\",\n            \"role\": \"EMPLOYEE\"\n        }\n    }\n}"
+        },
+        {
+          "name": "Fail",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\":\"aarav.employee@gmai.com\",\r\n    \"password\":\"Demo@123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "56"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"38-obZcUVkuBo9U8Ea/9i6cli+4R/0\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:41:42 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": false,\n    \"message\": \"Invalid email or password.\"\n}"
+        }
+      ]
     },
     {
       "name": "Get Goals",
@@ -74,7 +464,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdhYzI5YS0xYTdkLTQxMGMtYTZhYi1hYzIxZmU3ZTc0OWUiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3ODQwNzksImV4cCI6MTc5Njg3MDQ3OX0._bF7-0jYBQLKD3AQ1zImw0ZFUSmqjZsxl5fFOs3DmtU",
               "type": "string"
             }
           ]
@@ -95,7 +485,185 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "UnAuthenticateded",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/goals/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "goals",
+                ""
+              ]
+            }
+          },
+          "status": "Unauthorized",
+          "code": 401,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "55"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"37-J1JurpJaJ2iET3UTTfEcU3gjszc\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:43:33 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": false,\n    \"message\": \"Invalid or expired token.\"\n}"
+        },
+        {
+          "name": "Empty NoGoal Added",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/goals/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "goals",
+                ""
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "26"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1a-s3B6blipWxCo2IriQlJeaz0uh7I\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:44:08 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": []\n}"
+        },
+        {
+          "name": "Success Gal List",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/goals/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "goals",
+                ""
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "596"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"254-pnTHnldHWiPCp6Gcp6dGFjlpFX8\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:48:11 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": [\n        {\n            \"id\": \"c58ded4d-3a22-4a3b-af90-eb06a8f7e4a4\",\n            \"cycle_id\": \"856875cc-f3c4-4ff2-8bf6-84b33e8a8622\",\n            \"appraisal_id\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\n            \"employee_id\": \"207ac29a-1a7d-410c-a6ab-ac21fe7e749e\",\n            \"title\": \"Complete Demo Project 2\",\n            \"description\": \"10 lorem\",\n            \"weightage\": \"20.00\",\n            \"target_metric\": \"edfs\",\n            \"due_date\": \"2027-01-02T18:30:00.000Z\",\n            \"status\": \"PENDING_APPROVAL\",\n            \"manager_notes\": null,\n            \"reviewed_by\": null,\n            \"self_rating\": null,\n            \"self_comments\": null,\n            \"created_at\": \"2026-12-09T02:47:48.872Z\",\n            \"updated_at\": \"2026-12-09T02:47:48.872Z\",\n            \"first_name\": \"Aarav\",\n            \"last_name\": \"Shah\"\n        }\n    ]\n}"
+        }
+      ]
     },
     {
       "name": "Add Goals",
@@ -105,7 +673,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdhYzI5YS0xYTdkLTQxMGMtYTZhYi1hYzIxZmU3ZTc0OWUiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3ODQwNzksImV4cCI6MTc5Njg3MDQ3OX0._bF7-0jYBQLKD3AQ1zImw0ZFUSmqjZsxl5fFOs3DmtU",
               "type": "string"
             }
           ]
@@ -114,7 +682,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"cycleId\": \"b1b4caee-a38d-4b8d-ba87-8ec34421ae1e\",\r\n    \"title\": \"Complete Demo Project\",\r\n    \"description\": \"10 lorem\",\r\n    \"weightage\": \"20\",\r\n    \"targetMetric\": \"edfs\",\r\n    \"dueDate\": \"2027-01-03\"\r\n}",
+          "raw": "{\r\n    \"cycleId\": \"856875cc-f3c4-4ff2-8bf6-84b33e8a8622\",\r\n    \"title\": \"Complete Demo Project 2\",\r\n    \"description\": \"10 lorem\",\r\n    \"weightage\": \"20\",\r\n    \"targetMetric\": \"edfs\",\r\n    \"dueDate\": \"2027-01-03\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -135,7 +703,144 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "Wrong Appraisal Cycle",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"cycleId\": \"80f2b5b2-b6bd-4097-a3a5-ede66688cb16\",\r\n    \"title\": \"Complete Demo Project 2\",\r\n    \"description\": \"10 lorem\",\r\n    \"weightage\": \"20\",\r\n    \"targetMetric\": \"edfs\",\r\n    \"dueDate\": \"2027-01-03\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/goals/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "goals",
+                ""
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "63"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"3f-CiQijzj8FS87gToep2KQymIiF/U\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:46:07 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": false,\n    \"message\": \"Active appraisal cycle not found.\"\n}"
+        },
+        {
+          "name": "Success Goal Added",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"cycleId\": \"856875cc-f3c4-4ff2-8bf6-84b33e8a8622\",\r\n    \"title\": \"Complete Demo Project 2\",\r\n    \"description\": \"10 lorem\",\r\n    \"weightage\": \"20\",\r\n    \"targetMetric\": \"edfs\",\r\n    \"dueDate\": \"2027-01-03\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/goals/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "goals",
+                ""
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "554"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"22a-BQ9jbU2+O3izCRXQ++duo0XhMp8\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:47:48 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": {\n        \"id\": \"c58ded4d-3a22-4a3b-af90-eb06a8f7e4a4\",\n        \"cycle_id\": \"856875cc-f3c4-4ff2-8bf6-84b33e8a8622\",\n        \"appraisal_id\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\n        \"employee_id\": \"207ac29a-1a7d-410c-a6ab-ac21fe7e749e\",\n        \"title\": \"Complete Demo Project 2\",\n        \"description\": \"10 lorem\",\n        \"weightage\": \"20.00\",\n        \"target_metric\": \"edfs\",\n        \"due_date\": \"2027-01-02T18:30:00.000Z\",\n        \"status\": \"PENDING_APPROVAL\",\n        \"manager_notes\": null,\n        \"reviewed_by\": null,\n        \"self_rating\": null,\n        \"self_comments\": null,\n        \"created_at\": \"2026-12-09T02:47:48.872Z\",\n        \"updated_at\": \"2026-12-09T02:47:48.872Z\"\n    }\n}"
+        }
+      ]
     },
     {
       "name": "Approve / Reject Goals",
@@ -145,7 +850,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMzkwNWEwNi0wNTdlLTQwMWYtOGQ4NS00MjQ3NWMxMWM3NzAiLCJyb2xlIjoiREVQVF9NQU5BR0VSIiwiaWF0IjoxNzk2Nzg0MDQ4LCJleHAiOjE3OTY4NzA0NDh9.sbq-xx35M4STOWNHiK6RFoXagfGVl2J84FRkgUfQrSk",
               "type": "string"
             }
           ]
@@ -154,7 +859,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"goalId\":\"04bbebd4-8789-4bde-81a8-ed68f28af613\",\r\n    \"status\" :\"APPROVED\",\r\n    \"managerNotes\":\"Goal APPROVED\"\r\n}",
+          "raw": "{\r\n    \"goalId\":\"c58ded4d-3a22-4a3b-af90-eb06a8f7e4a4\",\r\n    \"status\" :\"APPROVED\",\r\n    \"managerNotes\":\"Goal APPROVED\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -175,17 +880,86 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "Success Manager Approve Goal",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"goalId\":\"c58ded4d-3a22-4a3b-af90-eb06a8f7e4a4\",\r\n    \"status\" :\"APPROVED\",\r\n    \"managerNotes\":\"Goal APPROVED\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/goals/review",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "goals",
+                "review"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "591"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"24f-NLgepvGEBQ/A9Xc+Hnc7zCrXf/U\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:49:45 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": {\n        \"id\": \"c58ded4d-3a22-4a3b-af90-eb06a8f7e4a4\",\n        \"cycle_id\": \"856875cc-f3c4-4ff2-8bf6-84b33e8a8622\",\n        \"appraisal_id\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\n        \"employee_id\": \"207ac29a-1a7d-410c-a6ab-ac21fe7e749e\",\n        \"title\": \"Complete Demo Project 2\",\n        \"description\": \"10 lorem\",\n        \"weightage\": \"20.00\",\n        \"target_metric\": \"edfs\",\n        \"due_date\": \"2027-01-02T18:30:00.000Z\",\n        \"status\": \"APPROVED\",\n        \"manager_notes\": \"Goal APPROVED\",\n        \"reviewed_by\": \"23905a06-057e-401f-8d85-42475c11c770\",\n        \"self_rating\": null,\n        \"self_comments\": null,\n        \"created_at\": \"2026-12-09T02:47:48.872Z\",\n        \"updated_at\": \"2026-12-09T02:49:45.187Z\"\n    }\n}"
+        }
+      ]
     },
     {
-      "name": "Self Evolutin",
+      "name": "Self Evalutin",
       "request": {
         "auth": {
           "type": "bearer",
           "bearer": [
             {
               "key": "token",
-              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdhYzI5YS0xYTdkLTQxMGMtYTZhYi1hYzIxZmU3ZTc0OWUiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3ODQwNzksImV4cCI6MTc5Njg3MDQ3OX0._bF7-0jYBQLKD3AQ1zImw0ZFUSmqjZsxl5fFOs3DmtU",
               "type": "string"
             }
           ]
@@ -194,7 +968,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"appraisalId\":\"24a9af13-9a03-4b9a-b1b4-c6ab790c81a4\",\r\n    \"overallRating\": \"4\",\r\n    \"summary\": \"Test\",\r\n    \"goalRatings\": [{\r\n      \"goalId\": \"04bbebd4-8789-4bde-81a8-ed68f28af613\",\r\n      \"rating\": 3,\r\n      \"comments\": \"Good progress\"\r\n    }]\r\n}",
+          "raw": "{\r\n    \"appraisalId\":\"fbb98121-a4be-4b86-8826-76d72a0886d0\",\r\n    \"overallRating\": \"4\",\r\n    \"summary\": \"Test\",\r\n    \"goalRatings\": [{\r\n      \"goalId\": \"c58ded4d-3a22-4a3b-af90-eb06a8f7e4a4\",\r\n      \"rating\": 3,\r\n      \"comments\": \"Good progress\"\r\n    }]\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -215,7 +989,76 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "Success Employee Self goal Evaluate",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"appraisalId\":\"fbb98121-a4be-4b86-8826-76d72a0886d0\",\r\n    \"overallRating\": \"4\",\r\n    \"summary\": \"Test\",\r\n    \"goalRatings\": [{\r\n      \"goalId\": \"c58ded4d-3a22-4a3b-af90-eb06a8f7e4a4\",\r\n      \"rating\": 3,\r\n      \"comments\": \"Good progress\"\r\n    }]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/evaluates/self-evaluation",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "evaluates",
+                "self-evaluation"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "150"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"96-Ur+BrFaGO9FSZHd4uTWpRgKy8n4\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:51:38 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"Self-assessment submitted.\",\n    \"data\": {\n        \"appraisalId\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\n        \"nextStage\": \"MANAGER_EVALUATION\"\n    }\n}"
+        }
+      ]
     },
     {
       "name": "Manager Evolution",
@@ -225,7 +1068,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMzkwNWEwNi0wNTdlLTQwMWYtOGQ4NS00MjQ3NWMxMWM3NzAiLCJyb2xlIjoiREVQVF9NQU5BR0VSIiwiaWF0IjoxNzk2Nzg0MDQ4LCJleHAiOjE3OTY4NzA0NDh9.sbq-xx35M4STOWNHiK6RFoXagfGVl2J84FRkgUfQrSk",
               "type": "string"
             }
           ]
@@ -234,7 +1077,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"appraisalId\": \"24a9af13-9a03-4b9a-b1b4-c6ab790c81a4\",\r\n    \"overallRating\": 4,\r\n    \"potentialRating\": \"HIGH\",\r\n    \"summary\": \"Consistently met goals and demonstrated strong potential.\"\r\n}",
+          "raw": "{\r\n    \"appraisalId\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\r\n    \"overallRating\": 4,\r\n    \"potentialRating\": \"HIGH\",\r\n    \"summary\": \"Consistently met goals and demonstrated strong potential.\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -255,7 +1098,76 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "Success Manager Evaluation",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"appraisalId\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\r\n    \"overallRating\": 4,\r\n    \"potentialRating\": \"HIGH\",\r\n    \"summary\": \"Consistently met goals and demonstrated strong potential.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/evaluates/manager-evaluation",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "evaluates",
+                "manager-evaluation"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "298"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"12a-CRsWmIom8aAP6Gj+shvR7wCkhas\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:53:51 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"Manager evaluation submitted successfully.\",\n    \"data\": {\n        \"recommendedIncrementPercent\": 10.5,\n        \"revisedBaseSalary\": 663000,\n        \"promotionRecommended\": false,\n        \"targetBonusPercent\": 20,\n        \"bonusMultiplier\": 1.15,\n        \"revisedBonusAmount\": 152490,\n        \"executiveAllowance\": 10000,\n        \"totalRevisedCTC\": 825490\n    }\n}"
+        }
+      ]
     },
     {
       "name": "Pending Promotion",
@@ -265,7 +1177,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzNGM0YTM1Ni03ZWUyLTQzOWUtOGJmMC0zMTBjZjdmYWM2NTYiLCJyb2xlIjoiSFJfTUFOQUdFUiIsImlhdCI6MTc5Njc4Mzk5MywiZXhwIjoxNzk2ODcwMzkzfQ.vLmxU1KNVeifmb8y3XPw0dcP4j4bvAYPkBABE4BqRHc",
               "type": "string"
             }
           ]
@@ -286,7 +1198,67 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "Success Get Increment list",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/increment/pending",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "increment",
+                "pending"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "897"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"381-vk4CWX+df3XK3yjj25AUcucQLGw\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:55:42 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"data\": [\n        {\n            \"id\": \"90884814-599e-491a-a4a4-9bff53a776d5\",\n            \"appraisal_id\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\n            \"recommended_increment_percent\": \"10.50\",\n            \"revised_base_salary\": \"663000.00\",\n            \"promotion_recommended\": false,\n            \"proposed_designation\": \"Software Engineer\",\n            \"target_bonus_percent\": \"20.00\",\n            \"bonus_multiplier\": \"1.15\",\n            \"revised_bonus_amount\": \"152490.00\",\n            \"executive_allowance\": \"10000.00\",\n            \"total_revised_ctc\": \"825490.00\",\n            \"effective_date\": \"2026-12-08T18:30:00.000Z\",\n            \"hr_approval_status\": \"PENDING_HR_APPROVAL\",\n            \"remarks\": \"Manager proposed 10.5% increment based on rating 4/5.\",\n            \"approved_by\": null,\n            \"approved_at\": null,\n            \"created_at\": \"2026-12-09T02:53:51.801Z\",\n            \"updated_at\": \"2026-12-09T02:53:51.801Z\",\n            \"employee_id\": \"207ac29a-1a7d-410c-a6ab-ac21fe7e749e\",\n            \"first_name\": \"Aarav\",\n            \"last_name\": \"Shah\",\n            \"employee_code\": \"EMP-001\",\n            \"current_salary\": \"600000.00\",\n            \"overall_rating\": \"4.0\",\n            \"potential_rating\": \"HIGH\"\n        }\n    ]\n}"
+        }
+      ]
     },
     {
       "name": "Finalize Promotion",
@@ -296,7 +1268,7 @@
           "bearer": [
             {
               "key": "token",
-              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIyMDdkZjcyNS04ZGM5LTQxMTItOWY1Yy1hZWJhYWNlNzNmMjAiLCJyb2xlIjoiRU1QTE9ZRUUiLCJpYXQiOjE3OTY3MzczNTEsImV4cCI6MTc5NjgyMzc1MX0.Hu8ye4ZFwGOi0P_aOfvrswTgyQeATsz7PKeNYa-bhlE",
+              "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiIzNGM0YTM1Ni03ZWUyLTQzOWUtOGJmMC0zMTBjZjdmYWM2NTYiLCJyb2xlIjoiSFJfTUFOQUdFUiIsImlhdCI6MTc5Njc4Mzk5MywiZXhwIjoxNzk2ODcwMzkzfQ.vLmxU1KNVeifmb8y3XPw0dcP4j4bvAYPkBABE4BqRHc",
               "type": "string"
             }
           ]
@@ -305,7 +1277,7 @@
         "header": [],
         "body": {
           "mode": "raw",
-          "raw": "{\r\n    \"appraisalId\": \"24a9af13-9a03-4b9a-b1b4-c6ab790c81a4\",\r\n    \"decision\": \"APPROVED\",\r\n    \"remarks\": \"1final approved\"\r\n}",
+          "raw": "{\r\n    \"appraisalId\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\r\n    \"decision\": \"APPROVED\",\r\n    \"remarks\": \"1final approved\"\r\n}",
           "options": {
             "raw": {
               "language": "json"
@@ -326,7 +1298,76 @@
           ]
         }
       },
-      "response": []
+      "response": [
+        {
+          "name": "Success Increment approved by hr",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"appraisalId\": \"fbb98121-a4be-4b86-8826-76d72a0886d0\",\r\n    \"decision\": \"APPROVED\",\r\n    \"remarks\": \"1final approved\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/increment/finalize",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "increment",
+                "finalize"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "64"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"40-zKkqZAmLkP4gKl4RBiM0k6a4/DI\""
+            },
+            {
+              "key": "Date",
+              "value": "Wed, 09 Dec 2026 02:56:41 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"Compensation approved successfully.\"\n}"
+        }
+      ]
     }
   ]
 }
